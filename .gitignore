@@ -1,0 +1,7 @@
+.env
+__pycache__/
+venv/
+*.pyc
+supabase/
+model/best_model.pth
+.DS_Store
